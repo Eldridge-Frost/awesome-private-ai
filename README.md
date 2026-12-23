@@ -44,6 +44,8 @@ The engines that load a model and answer. Most apps further down use one of thes
 
 The question everyone asks first. These are open models in common 4-bit builds, with a quarter of the memory (at least 8 GB) kept free for your system and apps. Run [local-llm-fit](https://github.com/byself-ae/local-llm-fit) to check your own computer and see rough speeds.
 
+- [llmfit](https://github.com/AlexsJones/llmfit) - The most complete tool for this: detects your hardware, scores hundreds of models and can benchmark them.
+
 | Memory | Biggest that fit | Notes |
 |---|---|---|
 | 8 GB | Qwen3.5 4B | Simple questions only. |
