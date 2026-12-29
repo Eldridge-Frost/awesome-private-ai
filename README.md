@@ -84,6 +84,7 @@ What people buy to run bigger models at home or in an office. Prices move fast, 
 - [Mac Studio](https://www.apple.com/mac-studio/) - Apple Silicon shares memory between chip and graphics, and the Ultra chips have the highest memory bandwidth you can buy in a desktop. Up to 512 GB on some configurations.
 - [AMD Ryzen AI Max+ 395 ("Strix Halo") mini PCs](https://www.tomshardware.com/desktops/mini-pcs/gmktec-evo-x2-ai-mini-pc-review) - Up to 128 GB of shared memory in a small box, for example the GMKtec EVO-X2 and the [Framework Desktop](https://frame.work/desktop). Lower bandwidth than a Mac Ultra, much lower price.
 - A PC with an NVIDIA graphics card - Fastest per dollar for models that fit entirely in the card's memory. The RTX 3090 and RTX 4090 have 24 GB, the RTX 5090 has 32 GB. A used 3090 is the usual budget choice.
+- [AMD Radeon AI PRO R9700](https://www.amd.com/en/products/graphics/workstations/radeon-ai-pro/ai-9000-series/amd-radeon-ai-pro-r9700.html) - A 32 GB card at a much lower price than NVIDIA's 32 GB card. Fewer AI programs support AMD cards, so check that yours does before buying.
 
 ## Arabic
 
