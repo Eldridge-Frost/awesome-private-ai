@@ -30,6 +30,7 @@ The engines that load a model and answer. Most apps further down use one of thes
 - [KoboldCpp](https://github.com/LostRuins/koboldcpp) - A single-file llama.cpp build with its own interface.
 - [LocalAI](https://github.com/mudler/LocalAI) - A local server that answers like the OpenAI API, so existing apps can point at your own machine.
 - [vLLM](https://github.com/vllm-project/vllm) - For serving many users from a server with graphics cards.
+- [Radiance](https://hub.docker.com/r/stilldeadcode/radiance) - Engine for AMD graphics cards, shipped as a Docker container, that swaps the loaded model on request so one machine can answer for several models. New project.
 
 ## Chat apps and interfaces
 
