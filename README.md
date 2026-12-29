@@ -103,6 +103,7 @@ We haven't tested these offline yet. If you have, tell us how they did.
 
 - [whisper.cpp](https://github.com/ggml-org/whisper.cpp) - OpenAI's Whisper running locally, on almost any computer.
 - [faster-whisper](https://github.com/SYSTRAN/faster-whisper) - A faster Whisper for Python.
+- [HearYou Voice](https://gethearyou.com) - Dictation app for Windows that types what you say into any app, in English and Hebrew. Recognition runs on the PC; it goes online only to download its models, check the licence and look for updates. Paid after a free trial, closed source.
 
 ## Voice: text to speech
 
