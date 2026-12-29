@@ -31,6 +31,7 @@ The engines that load a model and answer. Most apps further down use one of thes
 - [LocalAI](https://github.com/mudler/LocalAI) - A local server that answers like the OpenAI API, so existing apps can point at your own machine.
 - [vLLM](https://github.com/vllm-project/vllm) - For serving many users from a server with graphics cards.
 - [Radiance](https://hub.docker.com/r/stilldeadcode/radiance) - Engine for AMD graphics cards, shipped as a Docker container, that swaps the loaded model on request so one machine can answer for several models. New project.
+- [Eugene Plexus](https://eugeneplexus.com) - Free, open-source control panel that installs and manages local engines, checks which models fit your hardware, and gives each family member or app their own login. Windows, Linux and Docker; Mac still in testing. Early project.
 
 ## Chat apps and interfaces
 
