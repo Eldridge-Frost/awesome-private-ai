@@ -50,10 +50,13 @@ The question everyone asks first. These are open models in common 4-bit builds, 
 |---|---|---|
 | 8 GB | Qwen3.5 4B | Simple questions only. |
 | 16 GB | Gemma 4 12B, Qwen3.5 9B | Good for everyday writing and summaries. |
+| 24 GB | gpt-oss 20B | A clear step up from 16 GB. Gemma 4 26B-A4B also loads, but only with every other app closed. |
 | 32 GB | Qwen3.8 27B, Gemma 4 31B, GLM-4.7 Flash, gpt-oss 20B | The first size that feels like a real assistant. |
 | 48-64 GB | Qwen 4 35B-A3B | Fast because it uses only 3B of its 35B parameters per word. We measured 42-44 tokens/s on a 48 GB M5 Pro MacBook Pro. |
 | 128 GB | gpt-oss 120B, Mistral Medium 3.5 128B | gpt-oss is fast for its size; the dense Mistral is slow. Check Mistral's licence for business use. |
 | 512 GB | GLM-5.3, Nemotron 3 Ultra | Frontier-sized models on one machine, in 3- and 4-bit builds. |
+
+**Graphics cards count differently.** The table is by computer memory, where part is kept free for the system. On a graphics card nearly all of the memory goes to the model. A 24 GB card (RTX 3090, RTX 4090) holds Gemma 4 26B-A4B or gpt-oss 20B entirely, which is the fastest way to run them. Gemma 4 31B and GLM-4.7 Flash fit on it only with a short conversation and nothing else using the card.
 
 Speed depends on memory bandwidth more than on the chip. "Mixture of experts" models (Qwen 4 35B-A3B, gpt-oss, GLM-4.7 Flash, Gemma 4 26B-A4B) are several times faster than dense models of the same size.
 
@@ -79,7 +82,7 @@ What people buy to run bigger models at home or in an office. Prices move fast, 
 
 - [Mac Studio](https://www.apple.com/mac-studio/) - Apple Silicon shares memory between chip and graphics, and the Ultra chips have the highest memory bandwidth you can buy in a desktop. Up to 512 GB on some configurations.
 - [AMD Ryzen AI Max+ 395 ("Strix Halo") mini PCs](https://www.tomshardware.com/desktops/mini-pcs/gmktec-evo-x2-ai-mini-pc-review) - Up to 128 GB of shared memory in a small box, for example the GMKtec EVO-X2 and the [Framework Desktop](https://frame.work/desktop). Lower bandwidth than a Mac Ultra, much lower price.
-- A PC with an NVIDIA graphics card - Fastest per dollar for models that fit entirely in the card's memory (24 to 32 GB on consumer cards).
+- A PC with an NVIDIA graphics card - Fastest per dollar for models that fit entirely in the card's memory. The RTX 3090 and RTX 4090 have 24 GB, the RTX 5090 has 32 GB. A used 3090 is the usual budget choice.
 
 ## Arabic
 
