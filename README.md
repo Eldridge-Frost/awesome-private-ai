@@ -33,6 +33,7 @@ The engines that load a model and answer. Most apps further down use one of thes
 - [Radiance](https://hub.docker.com/r/stilldeadcode/radiance) - Engine for AMD graphics cards, shipped as a Docker container, that swaps the loaded model on request so one machine can answer for several models. New project.
 - [Eugene Plexus](https://eugeneplexus.com) - Free, open-source control panel that installs and manages local engines, checks which models fit your hardware, and gives each family member or app their own login. Windows, Linux and Docker; Mac still in testing. Early project.
 - [Basalt](https://github.com/jesdga95/basalt) - Fast engine for NVIDIA RTX 50-series cards only, with its own model packs instead of GGUF. Keeps the unused parts of big models in system memory, so a 16 GB card with 64 GB of RAM runs Qwen 4 35B-A3B. New project.
+- [Strata](https://github.com/Niko1221/Strata) - Engine for very large mixture-of-experts models on a home PC: the parts every word needs stay on the graphics card and the rest runs from system memory, so a 125B model runs on a gaming PC with plenty of RAM. NVIDIA RTX 20 to 50, recent AMD Radeon, and Apple Silicon. One-click install, MIT. [PolyStrata](https://github.com/VecSzn/PolyStrata) builds on it with more models and a browser chat.
 
 ## Chat apps and interfaces
 
